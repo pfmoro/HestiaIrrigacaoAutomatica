@@ -1,5 +1,5 @@
 
-# Projeto de Irrigação de Jardim Remota (IoT)
+# Héstia - Projeto de Irrigação de Jardim Remota (IoT)
 
 ## 🌿 Introdução
 
